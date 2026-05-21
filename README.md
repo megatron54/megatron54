@@ -20,7 +20,7 @@ Interested in **AI/LLMs**, **network security**, **backend systems**, and **data
 | Project | Description |
 |---------|-------------|
 | [DocuMind](https://github.com/megatron54/DocuMind) | Multi-agent RAG platform that turns document collections into intelligent assistants. FastAPI + React + Qdrant. |
-| [ford-hackathon-2026](https://github.com/megatron54/ford-hackathon-2026) | ML model to predict assembly line stoppages before they happen. LightGBM, AUC 0.89. |
+| [Line Stoppages Prediction](https://github.com/megatron54/line-stoppages-prediction) | ML model to predict assembly line stoppages before they happen. LightGBM, AUC 0.89. |
 
 ## Currently Working On
 
