@@ -22,17 +22,17 @@ Currently open to new engineering opportunities.
 | Project | Description |
 |---------|-------------|
 | [Pulse](https://github.com/megatron54/Pulse) | Multi-goal AI personal trainer (strength, hypertrophy, endurance, martial arts, body composition) integrated with Garmin. Python. |
-| [Helios](https://github.com/megatron54/Helios) | Solar energy production simulator with real-time 3D visualization. C++ WASM engine + React + Three.js. |
 | [DocuMind](https://github.com/megatron54/DocuMind) | Desktop document assistant — chat with your files locally using Ollama. Tauri 2 + Rust. |
 | [JobPilot](https://github.com/megatron54/JobPilot) | AI-powered job application assistant — generates cover letters, recruiter messages, and interview prep from a CV. Python + local LLMs. |
+| [Helios](https://github.com/megatron54/Helios) | Solar energy production simulator with real-time 3D visualization. C++ WASM engine + React + Three.js. |
 | [ai-track-engineer](https://github.com/megatron54/ai-track-engineer) | AI race engineer for Assetto Corsa: real-time telemetry, lap analysis, voice coaching, physics-based Setup Lab. Python. |
-| [NetGlobe](https://github.com/megatron54/NetGlobe) | Real-time 3D network traffic visualization on an interactive globe. TypeScript. |
 | [Specter](https://github.com/megatron54/specter) | IoT network reconnaissance framework for ethical security auditing. Python + Scapy. |
-| [Line Stoppages Prediction](https://github.com/megatron54/line-stoppages-prediction) | Assembly line stoppage prediction — Ford Hackathon 2026. LightGBM, AUC 0.89. |
-| [KukaLog](https://github.com/megatron54/kukalog) | Industrial robot incident logging system for manufacturing environments. Flask + SQLite. |
 
 ## Other Work
 
+- **[NetGlobe](https://github.com/megatron54/NetGlobe)** — Real-time 3D network traffic visualization on an interactive globe
+- **[Line Stoppages Prediction](https://github.com/megatron54/line-stoppages-prediction)** — Assembly line stoppage prediction, Ford Hackathon 2026 (LightGBM, AUC 0.89)
+- **[KukaLog](https://github.com/megatron54/kukalog)** — Industrial robot incident logging system for manufacturing environments
 - **[IDS in SDN](https://github.com/megatron54/IDS-SDN-Overview)** — Bachelor's thesis: intrusion detection system generalization across SDN topologies
 - **[FisioAct](https://github.com/megatron54/FisioAct-Overview)** — Physiotherapy activity tracking platform (full-stack web + mobile)
 
